@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>About Project</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.1/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+      /* Glass effect style */
+      .glass-card {
+        background: rgba(255, 255, 255, 0.25);
+        border-radius: 15px;
+        backdrop-filter: blur(12px);
+        -webkit-backdrop-filter: blur(12px);
+        box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+        border: 1px solid rgba(255, 255, 255, 0.4);
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+      }
+      .glass-card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 8px 30px rgba(0, 0, 0, 0.2);
+      }
+      body {
+        background: linear-gradient(135deg, #127a87 0%, #9face6 100%);
+        min-height: 100vh;
+      }
+      /* Black text for member names */
+      .glass-card h5 {
+        color: #000 !important;
+        font-weight: bold;
+      }
+      .section-title {
+        color: #000;
+        font-weight: bold;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container my-5">
+
+      <!-- Project Info with Glass Effect -->
+      <div class="glass-card p-4 mb-5">
+        <h1 class="text-center section-title mb-3">About the Project</h1>
+
+        <p class="lead text-center">
+          This project is a <strong>Medical Health Recommendation System</strong> that combines
+          Artificial Intelligence, Machine Learning, and Web Technologies to help users
+          predict possible health conditions based on their symptoms.
+        </p>
+
+        <h4 class="mt-4 text-dark">Objectives</h4>
+        <ul>
+          <li>Assist users in identifying potential diseases by analyzing symptoms.</li>
+          <li>Provide educational resources such as descriptions, precautions, and treatments.</li>
+          <li>Promote health awareness and early detection of medical conditions.</li>
+          <li>Create a user-friendly web platform that is accessible to everyone.</li>
+        </ul>
+
+        <h4 class="mt-4 text-dark">Key Features</h4>
+        <ul>
+          <li>Symptom-based disease prediction using Machine Learning models.</li>
+          <li>Comprehensive information about each disease (precautions, medications, diet, and workout tips).</li>
+          <li>Interactive and responsive web interface built with Bootstrap.</li>
+          <li>Seamless integration of AI models with Flask backend.</li>
+        </ul>
+
+        <h4 class="mt-4 text-dark">Technologies Used</h4>
+        <ul>
+          <li><strong>Frontend:</strong> HTML, CSS, Bootstrap 5</li>
+          <li><strong>Backend:</strong> Python (Flask)</li>
+          <li><strong>Machine Learning:</strong> Scikit-learn, Pandas, NumPy</li>
+          <li><strong>Dataset:</strong> Symptoms and disease mapping dataset</li>
+        </ul>
+
+        <h4 class="mt-4 text-dark">Future Scope</h4>
+        <ul>
+          <li>Integration with wearable health devices for real-time monitoring.</li>
+          <li>Support for multiple languages to reach a wider audience.</li>
+          <li>Mobile application for quick and easy health guidance.</li>
+          <li>More advanced AI models for higher accuracy in disease prediction.</li>
+        </ul>
+
+        <p class="mt-4">
+          By integrating healthcare knowledge with intelligent prediction models, this project aims to
+          make healthcare guidance more accessible, improve decision-making, and provide support
+          for individuals before consulting medical professionals.
+        </p>
+      </div>
+
+      <!-- Team Section with Glass Effect -->
+      <div class="glass-card p-4 border-0">
+        <h2 class="text-center section-title mb-4">Meet Our Team</h2>
+        <div class="row row-cols-1 row-cols-md-3 g-4 justify-content-center">
+
+          <!-- Member 1 -->
+          <div class="col">
+            <div class="glass-card h-100 text-center p-4">
+              <h5 class="card-title">Sanket Chorghade</h5>
+            </div>
+          </div>
+
+          <!-- Member 2 -->
+          <div class="col">
+            <div class="glass-card h-100 text-center p-4">
+              <h5 class="card-title">Prathamesh Jaybhaye </h5>
+            </div>
+          </div>
+
+          <!-- Member 3 -->
+          <div class="col">
+            <div class="glass-card h-100 text-center p-4">
+              <h5 class="card-title">Abhishek Suryawanshi</h5>
+            </div>
+          </div>
+
+          <!-- Member 4 -->
+          <div class="col">
+            <div class="glass-card h-100 text-center p-4">
+              <h5 class="card-title">Sachin Adhe</h5>
+            </div>
+          </div>
+
+
+
+        </div>
+      </div>
+
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.1/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
